@@ -35,10 +35,10 @@ Video và ảnh thực nghiệm: [Google Drive](https://drive.google.com/drive/f
 
 Thêm `Debounce_ip/ip_repo` vào Vivado IP Repository, đưa IP vào block design, kết nối AXI, clock, reset, `btn_raw[3:0]` và `irq` tới AXI Interrupt Controller. Thêm file XDC, tạo bitstream, export XSA và tạo application Vitis từ `vitis/helloworld.c`.
 
-Chân nút nhấn: `btn_raw[0] = D9`, `btn_raw[1] = C9`, `btn_raw[2] = B9`, `btn_raw[3] = B8`. Mở UART theo cấu hình platform, thường là 115200 baud, 8N1.
+Chân nút nhấn: `btn_raw[0] = D9`, `btn_raw[1] = C9`, `btn_raw[2] = B9`, `btn_raw[3] = B8`. Mở UART theo cấu hình platform, thường là 9600 baud, 8N1.
 
 ## Kết quả
 
 Custom IP đã được đóng gói cho Vivado IP Catalog. Testbench kiểm tra lọc dội, nhấn/thả, chốt/xóa cờ, giao tiếp AXI và IRQ. Ứng dụng Vitis xử lý sự kiện bằng interrupt và in trạng thái lên UART.
 
-Phiên bản hiện tại có 4 kênh, chưa phải thiết kế 8 kênh với các thanh ghi `RISE_EN`, `FALL_EN`, `FLAGS`, `CLEAR`, `INPUT`. Repository chưa kèm script build, bitstream, XSA hoặc báo cáo timing/DRC cụ thể.
+
